@@ -18,6 +18,6 @@ I build tools that help developers check a coding agent’s claims against the c
 
 ## Background
 
-In 25+ years in software, I’ve built developer tools for telecom teams and spent six years running a marketplace as co-founder and CTO.
+In 25+ years in software, I’ve built developer tools for telecom teams, run a marketplace for six years as co-founder and CTO, and designed Azure infrastructure for a banking compliance product.
 
 I work in Finnish and English and welcome hands-on architecture and technical lead roles.
