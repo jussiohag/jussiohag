@@ -2,7 +2,7 @@
 
 **AI & platform architect · Helsinki, Finland**
 
-I help teams use coding agents and build cloud services they can run themselves. At Digia I led the technical work of a three-person team and designed the Azure environment for a banking compliance product.
+I build tools that help developers check a coding agent’s claims against the code it changed and the tests it ran. I also design cloud services on AWS, Azure and Google Cloud.
 
 [Portfolio](https://jussiohag.vercel.app/) · [Experience](https://jussiohag.vercel.app/#experience) · [LinkedIn](https://linkedin.com/in/jussihagstrom)
 
@@ -16,4 +16,8 @@ I help teams use coding agents and build cloud services they can run themselves.
 - **[Helsinki service search](https://github.com/jussiohag/helsinki-rag-gcp)**. Search over 21,498 service points. [Compare two runs](https://jussiohag.vercel.app/#helsinki-service-search) to see how one bad citation fails the evaluation, or inspect the [Cloud Run load test](https://github.com/jussiohag/helsinki-rag-gcp/blob/main/docs/scaling.md).
 - **[AWS reference architectures](https://github.com/jussiohag/aws-projects)**. Four deployments in Python and CDK. The [design notes](https://github.com/jussiohag/aws-projects/blob/main/docs/architecture.md) explain why I left the NAT gateway out of a two-zone Fargate service.
 
-My 25+ years in software include telecom developer tools, CI/CD and six years running a marketplace as co-founder and CTO. I work in Finnish and English and welcome hands-on architecture and technical lead roles.
+## Background
+
+In 25+ years in software, I’ve built developer tools for telecom teams, run a marketplace for six years as co-founder and CTO, and led technical work on a banking compliance product at Digia.
+
+I work in Finnish and English and welcome hands-on architecture and technical lead roles.
