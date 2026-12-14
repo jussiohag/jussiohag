@@ -1,43 +1,19 @@
-# Jussi Hagstr&ouml;m
+# Jussi Hagström
 
-**AI &amp; platform architect · Helsinki, Finland**
+**AI & platform architect · Helsinki, Finland**
 
-I build agent systems and the infrastructure they run on. 25 years in software across
-enterprise CI/CD platforms, global software delivery, and a founding CTO role. Since 2024
-hands-on with AI engineering, working on multi-agent orchestration, RAG on AWS, and agentic
-developer tooling.
+I help teams use coding agents and build cloud services they can run themselves. At Digia I led the technical work of a three-person team and designed the Azure environment for a banking compliance product.
 
-[Portfolio](https://jussiohag.vercel.app) · [LinkedIn](https://linkedin.com/in/jussihagstrom)
+[Portfolio](https://jussiohag.vercel.app/) · [Experience](https://jussiohag.vercel.app/#experience) · [LinkedIn](https://linkedin.com/in/jussihagstrom)
 
-## Selected work
+## Try the demos
 
-| Project | What it is | Stack |
-|---------|-----------|-------|
-| [AWS architecture demos](https://github.com/jussiohag/aws-projects) | Four production-shaped patterns deployed to `eu-north-1`. Data lake with Iceberg schema evolution, two-AZ Fargate service with no NAT Gateway, RAG over Bedrock, CloudFront static hosting. Infrastructure as code end to end. | CDK (Python), Bedrock, Glue, Athena, Fargate, DynamoDB |
-| [Portfolio](https://jussiohag.vercel.app) | Project showcase and case studies | React, Vite |
-| [PIP-BOY 3000](https://pipboy-nu.vercel.app) | Retro terminal dashboard, Fallout-styled | React, Vite |
+- **[Agent Review Lab](https://jussiohag.vercel.app/#agent-review-lab)**. An agent says a bug is fixed. Inspect the evidence and decide whether to merge. Eight sample changes, including four deliberately flawed handoffs.
+- **[Neuralese](https://jussiohag.vercel.app/#neuralese)**. A shift note and an inventory system disagree. Change the scenario and see when the agent stops for human review.
 
-Not public, but part of the daily work. A multi-agent orchestrator that dispatches parallel
-AI coding sessions with structured output validation and independent test verification, and
-a browser automation tool that fills multi-step application forms across a dozen ATS
-platforms.
+## Read the code
 
-## Stack
+- **[Helsinki service search](https://github.com/jussiohag/helsinki-rag-gcp)**. Search over 21,498 service points. [Compare two runs](https://jussiohag.vercel.app/#helsinki-service-search) to see how one bad citation fails the evaluation, or inspect the [Cloud Run load test](https://github.com/jussiohag/helsinki-rag-gcp/blob/main/docs/scaling.md).
+- **[AWS reference architectures](https://github.com/jussiohag/aws-projects)**. Four deployments in Python and CDK. The [design notes](https://github.com/jussiohag/aws-projects/blob/main/docs/architecture.md) explain why I left the NAT gateway out of a two-zone Fargate service.
 
-**AI and agents** Multi-agent orchestration, RAG, evaluation harnesses, MCP, prompt and
-context engineering
-
-**Cloud** AWS (CDK, Lambda, Bedrock, Fargate, S3, Glue, Athena, CloudFront), Docker, Linux
-
-**Code** Python, TypeScript, JavaScript, React, Bash
-
-**Delivery** CI/CD (GitHub Actions, GitLab CI, Jenkins), test automation, technical program
-management, Scrum (CSM)
-
-## Background
-
-MSc Computer Science, University of Helsinki. Started as an engineer, spent the middle of
-the career running platform and delivery programs for telecom and enterprise clients, then
-founded and ran a company as CTO. Now back on the technical side, building with AI.
-
-Open to architect and technical lead roles in Helsinki or remote.
+My 25+ years in software include telecom developer tools, CI/CD and six years running a marketplace as co-founder and CTO. I work in Finnish and English and welcome hands-on architecture and technical lead roles.

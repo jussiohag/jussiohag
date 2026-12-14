@@ -7,7 +7,6 @@
 !README.md
 !SECURITY.md
 !.gitignore
-!commitlint.config.js
 
 # Allowed directories (must un-ignore dir then contents)
 !.github/
