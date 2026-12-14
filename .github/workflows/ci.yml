@@ -1,5 +1,4 @@
 name: CI
-# Template v2.0.0 — source: ~/Desktop/coding/pm/hooks/ci-templates/ci.yml
 
 on:
   push:
